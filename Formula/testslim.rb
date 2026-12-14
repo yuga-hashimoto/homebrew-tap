@@ -1,26 +1,26 @@
 class Testslim < Formula
   desc "Compress verbose test & build logs by 80-95% for AI coding agents"
   homepage "https://github.com/yuga-hashimoto/testslim"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.1.0/testslim_0.1.0_darwin_arm64.tar.gz"
-      sha256 "e11918b23cf9d3c9e70fd78428e532c7d30610af1a419f447d043dd929532fca"
+      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.2.0/testslim_0.2.0_darwin_arm64.tar.gz"
+      sha256 "4d3bcf3d1ac438bf2fd665249e89f9253b3475c01acc5a49eda2abe3350ff27d"
     else
-      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.1.0/testslim_0.1.0_darwin_amd64.tar.gz"
-      sha256 "26f54e8215dee464c094c6c3a91dc3a41e0fa33fd3b43e735b5ca4a4ce584018"
+      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.2.0/testslim_0.2.0_darwin_amd64.tar.gz"
+      sha256 "0b7db7442b70ad85c140d2142bc5e19607d80c675d135bfb03fcfd956966cc45"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.1.0/testslim_0.1.0_linux_arm64.tar.gz"
-      sha256 "b5c4ddcf0ad4640c550d81f34a9c4fae71d7c62d531c27de73fa1320a3628395"
+      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.2.0/testslim_0.2.0_linux_arm64.tar.gz"
+      sha256 "605166a5d84d3f738b52d7fc236b42392cf7cb7d9f6118d7a9dc3a52044c7151"
     else
-      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.1.0/testslim_0.1.0_linux_amd64.tar.gz"
-      sha256 "2eb9f1980687419419bbd412b74cf120cca6b6b2d340329dd3527195dce4a3f4"
+      url "https://github.com/yuga-hashimoto/testslim/releases/download/v0.2.0/testslim_0.2.0_linux_amd64.tar.gz"
+      sha256 "08af0a22408717a5e7b2eb20b3cb6c8c10e8c023591265cc855082e87e25c0aa"
     end
   end
 
